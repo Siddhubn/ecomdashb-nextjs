@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>E-commerce Dashboard — Sample orders and revenue</title>
+  <meta name="description" content="A Next.js page of sample orders, revenue, customers, and products, with a light and dark theme. The figures and the navigation are placeholders.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0b0b0b">
+  <link rel="canonical" href="https://siddhubn.github.io/ecomdashb-nextjs/">
+  <meta property="og:title" content="E-commerce Dashboard">
+  <meta property="og:description" content="A Next.js page of sample orders, revenue, customers, and products, with a light and dark theme. The figures and the navigation are placeholders.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://siddhubn.github.io/ecomdashb-nextjs/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#content">E-commerce Dashboard</a>
+      <nav class="site-nav" aria-label="Sections">
+        <ul>
+          <li><a href="#what">What it is</a></li>
+          <li><a href="#used">Where it's used</a></li>
+          <li><a href="#run">Run locally</a></li>
+          <li><a href="#stack">Tech stack</a></li>
+          <li><a href="#future">Future scope</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="content">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">Next.js · React</p>
+          <h1 id="content" tabindex="-1">E-commerce Dashboard</h1>
+          <p class="tagline">One page of sample orders, revenue, customers, and products, with a light and dark switch.</p>
+          <ul class="badges" aria-label="Technologies">
+            <li>Next.js</li>
+            <li>React</li>
+            <li>Boxicons</li>
+            <li>react-icons</li>
+          </ul>
+          <div class="hero-actions">
+            <a class="btn btn-github" href="https://github.com/Siddhubn/ecomdashb-nextjs">View on GitHub</a>
+            <a class="btn btn-live" href="app/">Live Preview</a>
+          </div>
+        </div>
+        <aside class="hero-aside">
+          <svg class="mark" viewBox="0 0 160 160" fill="none" aria-hidden="true">
+            <rect x="18" y="18" width="124" height="124" stroke="#ffffff" stroke-width="3"/>
+            <rect x="18" y="18" width="36" height="124" fill="#e10600"/>
+            <rect x="66" y="40" width="64" height="14" fill="#ffffff"/>
+            <rect x="66" y="66" width="48" height="14" fill="#e10600"/>
+            <rect x="66" y="92" width="56" height="14" fill="#ffffff"/>
+            <rect x="66" y="118" width="32" height="14" fill="#e10600"/>
+          </svg>
+          <dl class="aside-facts">
+            <div>
+              <dt>New orders</dt>
+              <dd>25, written in the page</dd>
+            </div>
+            <div>
+              <dt>Customers</dt>
+              <dd>300, written in the page</dd>
+            </div>
+            <div>
+              <dt>Revenue</dt>
+              <dd>$53,000, written in the page</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="what" aria-labelledby="what-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-index">01</p>
+          <h2 id="what-heading">What it is</h2>
+        </div>
+        <div class="prose">
+          <p>E-commerce Dashboard is a Next.js page. <code>pages/index.js</code> renders a sidebar, a top bar, and a main area. The package name in <code>package.json</code> is <code>ecommercedashb</code>.</p>
+          <p>The main area shows three totals, a recent-orders table, and a most-sold list. Those numbers are typed into <code>components/MainContent.js</code>. Nothing loads them from a server. The README says the same thing: fictional order records, and no backend.</p>
+          <p>A checkbox in the top bar adds or removes the <code>dark</code> class on <code>document.body</code>. It starts unchecked, so the page opens in the light theme. The choice is not stored.</p>
+        </div>
+        <div class="card-grid">
+          <article class="card">
+            <h3>The page</h3>
+            <p>The only route is <code>/</code>. The heading in <code>pages/index.js</code> reads “Welcome to E-commerce Dashboard”. The main heading in <code>components/MainContent.js</code> reads “Dashboard”.</p>
+          </article>
+          <article class="card">
+            <h3>Three totals</h3>
+            <p>The boxes say 25 new orders, 300 customers, and $53,000 total revenue.</p>
+          </article>
+          <article class="card">
+            <h3>Recent orders</h3>
+            <p>Four rows: Sample Customer 01 on 2026-02-21 (Completed), 02 on 2026-02-10 (Pending), 03 on 2026-01-05 (Processing), and 04 on 2025-12-28 (Pending). Each avatar is the <code>FaUserCircle</code> icon.</p>
+          </article>
+          <article class="card">
+            <h3>Most sold</h3>
+            <p>Cargo Pant (100), Bagpack (95), Hoodie (85), Black Tshirt 4 (75), and Adidas shoes (70). The labels are the strings in the component, including “Bagpack” and “Black Tshirt 4”.</p>
+          </article>
+          <article class="card">
+            <h3>Sidebar</h3>
+            <p>Dashboard is marked active. Orders, Products, Customers, Analytics, Settings, and Logout are links to <code>#</code>. The brand image <code>src</code> is an empty string.</p>
+          </article>
+          <article class="card">
+            <h3>Top bar</h3>
+            <p>Categories, search, the bell (the badge says 5), and the profile image are not wired to data. The profile <code>src</code> is empty. Search submits to <code>#</code>.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="used" aria-labelledby="used-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-index">02</p>
+          <h2 id="used-heading">Where it's used</h2>
+        </div>
+        <div class="prose">
+          <p>This is a layout you open yourself. It is not a shop admin, and it does not talk to a store. Use it to look at the sidebar, the theme switch, and the sample table.</p>
+        </div>
+        <div class="split-grid">
+          <article class="card">
+            <h3>On your machine</h3>
+            <p><code>npm run dev</code> serves the page at <code>http://localhost:3000</code>. That is the URL in the README.</p>
+          </article>
+          <article class="card">
+            <h3>GitHub Pages</h3>
+            <p>This showcase is the site root. Live Preview opens the exported dashboard at <code>app/</code>, which is <code>https://siddhubn.github.io/ecomdashb-nextjs/app/</code>.</p>
+          </article>
+          <article class="card">
+            <h3>A static export</h3>
+            <p><code>next.config.ts</code> sets <code>output</code> to <code>export</code>. <code>npm run build</code> writes the files to <code>out/</code>. The Pages workflow copies that folder to <code>docs/app/</code> before upload.</p>
+          </article>
+          <article class="card">
+            <h3>Not a live catalog</h3>
+            <p>Download Report, the filters, and the plus icon are links or icons with no handler. There is no API route under <code>pages/</code>.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="run" aria-labelledby="run-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-index">03</p>
+          <h2 id="run-heading">Run it locally</h2>
+        </div>
+        <div class="prose">
+          <h3>Prerequisites</h3>
+          <ul class="plain-list">
+            <li>Node.js and npm. <code>package.json</code> has no <code>engines</code> field. <code>.github/workflows/pages.yml</code> installs Node 24.</li>
+            <li>The repo lockfile is <code>package-lock.json</code>. The README installs with <code>npm ci</code>.</li>
+          </ul>
+        </div>
+
+        <div class="copyable">
+          <div class="code-bar">
+            <p class="block-label">Clone and install</p>
+            <div class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="cmd-install" aria-label="Copy install commands">
+                <svg class="icon icon-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+                <svg class="icon icon-check" aria-hidden="true"><use href="#i-check"></use></svg>
+              </button>
+              <span class="tip" role="status"></span>
+            </div>
+          </div>
+          <pre tabindex="0"><code id="cmd-install">git clone https://github.com/Siddhubn/ecomdashb-nextjs.git
+cd ecomdashb-nextjs
+npm ci
+npm run dev</code></pre>
+        </div>
+        <p>The default branch is <code>ecom</code>, so a plain clone checks that branch out. <code>npm run dev</code> runs <code>next dev</code>.</p>
+
+        <h3>Environment variables</h3>
+        <p>The page components do not read environment variables. There is no <code>.env.example</code>. <code>.gitignore</code> ignores <code>.env*</code>.</p>
+        <dl class="env-list">
+          <div>
+            <dt>GITHUB_ACTIONS</dt>
+            <dd>Read only in <code>next.config.ts</code>. GitHub Actions sets it to <code>true</code>, and then <code>basePath</code> is <code>/ecomdashb-nextjs/app</code>. When it is unset, <code>basePath</code> is empty. <code>npm run dev</code> leaves it unset.</dd>
+          </div>
+        </dl>
+
+        <div class="copyable">
+          <div class="code-bar">
+            <p class="block-label">Open</p>
+            <div class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="cmd-open" aria-label="Copy local URL">
+                <svg class="icon icon-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+                <svg class="icon icon-check" aria-hidden="true"><use href="#i-check"></use></svg>
+              </button>
+              <span class="tip" role="status"></span>
+            </div>
+          </div>
+          <pre tabindex="0"><code id="cmd-open">http://localhost:3000</code></pre>
+        </div>
+        <p>Then open:</p>
+        <ul class="route-list">
+          <li><code>http://localhost:3000/</code> the dashboard</li>
+        </ul>
+
+        <div class="copyable">
+          <div class="code-bar">
+            <p class="block-label">Static export</p>
+            <div class="copy">
+              <button type="button" class="copy-button" command="--copy" commandfor="cmd-build" aria-label="Copy build command">
+                <svg class="icon icon-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+                <svg class="icon icon-check" aria-hidden="true"><use href="#i-check"></use></svg>
+              </button>
+              <span class="tip" role="status"></span>
+            </div>
+          </div>
+          <pre tabindex="0"><code id="cmd-build">npm run build</code></pre>
+        </div>
+        <p><code>npm run build</code> runs <code>next build</code> and writes <code>out/</code>. That folder is gitignored. On a push to <code>ecom</code>, <code>.github/workflows/pages.yml</code> runs the same build, copies <code>out/</code> into <code>docs/app/</code>, and uploads <code>docs/</code>. The showcase <code>index.html</code> stays at the root of that upload.</p>
+        <p><code>package.json</code> also has <code>npm start</code> (<code>next start</code>) and <code>npm run lint</code> (<code>eslint</code>). The README and the Pages workflow do not use them.</p>
+      </div>
+    </section>
+
+    <section class="section" id="stack" aria-labelledby="stack-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-index">04</p>
+          <h2 id="stack-heading">Tech stack</h2>
+        </div>
+        <ul class="stack">
+          <li>
+            <strong>Next.js 16.1.6</strong>
+            <p>Pages router. <code>pages/_app.js</code> imports <code>styles/globals.css</code>. <code>pages/index.js</code> is the only page. <code>output: "export"</code> in <code>next.config.ts</code>.</p>
+          </li>
+          <li>
+            <strong>React 19.2.3</strong>
+            <p><code>react</code> and <code>react-dom</code> are both pinned to 19.2.3. The components are JavaScript, not TypeScript.</p>
+          </li>
+          <li>
+            <strong>Boxicons 2.1.4</strong>
+            <p><code>components/Navbar.js</code> imports <code>boxicons/css/boxicons.min.css</code>. The sidebar and the main area use <code>bx</code> icon classes.</p>
+          </li>
+          <li>
+            <strong>react-icons 5.5.0</strong>
+            <p><code>components/MainContent.js</code> uses <code>FaUserCircle</code> for the four order rows.</p>
+          </li>
+          <li>
+            <strong>Tailwind CSS 4.2.0</strong>
+            <p><code>postcss.config.mjs</code> loads <code>@tailwindcss/postcss</code>. <code>styles/globals.css</code> does not import Tailwind. The layout rules in that file are plain CSS.</p>
+          </li>
+          <li>
+            <strong>TypeScript 5.9.3</strong>
+            <p>Used for <code>next.config.ts</code> and <code>tsconfig.json</code>. The pages and components are <code>.js</code> files.</p>
+          </li>
+          <li>
+            <strong>GitHub Actions</strong>
+            <p><code>.github/workflows/pages.yml</code> builds on <code>ecom</code> with Node 24 and deploys with <code>actions/deploy-pages</code>. Pages is already a workflow deploy from branch <code>ecom</code>, path <code>/</code>.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="future" aria-labelledby="future-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-index">05</p>
+          <h2 id="future-heading">Future scope</h2>
+        </div>
+        <div class="prose">
+          <p>These are the next steps already visible in the code and the README, not a new product plan.</p>
+        </div>
+        <ol class="steps">
+          <li>Point the sidebar, the top bar, the breadcrumb, and Download Report somewhere other than <code>#</code>. <code>pages/</code> has no second route, and those controls have no click handlers.</li>
+          <li>Set a real <code>src</code> on the brand image in <code>components/Sidebar.js</code> and the profile image in <code>components/Navbar.js</code>. Both are empty strings. The five SVGs in <code>public/</code> (<code>file.svg</code>, <code>globe.svg</code>, <code>next.svg</code>, <code>vercel.svg</code>, <code>window.svg</code>) are not referenced.</li>
+          <li>Replace the hardcoded totals, order rows, and product sales in <code>components/MainContent.js</code>. No file calls <code>fetch</code>, and there is no data module.</li>
+          <li>Keep the theme after a reload. <code>isDarkMode</code> starts as <code>false</code> in <code>components/Navbar.js</code> and is not read from storage.</li>
+          <li>Load Poppins and Lato, or stop naming them. <code>styles/globals.css</code> sets <code>--poppins</code> and <code>--lato</code>, and no file imports those fonts.</li>
+          <li>Use the Tailwind plugin, or remove it. <code>postcss.config.mjs</code> registers <code>@tailwindcss/postcss</code>, and <code>styles/globals.css</code> never imports Tailwind.</li>
+          <li>Line up the lint setup. <code>npm run lint</code> runs <code>eslint</code>, and <code>eslint.config.mjs</code> imports <code>eslint/config</code> plus <code>eslint-config-next/core-web-vitals</code> and <code>eslint-config-next/typescript</code>. The lockfile pins ESLint 4.19.1 and <code>eslint-config-next</code> 0.2.4.</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Built by <a href="https://github.com/Siddhubn">Siddharth B N</a></p>
+    </div>
+  </footer>
+
+  <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true">
+    <symbol id="i-copy" viewBox="0 0 24 24">
+      <rect x="8" y="8" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.75"></rect>
+      <path d="M16 8V5H4v12h3" fill="none" stroke="currentColor" stroke-width="1.75"></path>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24">
+      <path d="M5 12.5 10 17.5 19 7.5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path>
+    </symbol>
+  </svg>
+  <script src="script.js"></script>
+</body>
+</html>

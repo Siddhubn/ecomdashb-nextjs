@@ -1,5 +1,7 @@
 # E-commerce Dashboard
 
+**Live site:** https://siddhubn.github.io/ecomdashb-nextjs/
+
 **[Check out the live demo](https://siddhubn.github.io/ecomdashb-nextjs/)** · GitHub Pages
 
 A Next.js dashboard prototype for reviewing sample order, revenue, customer, and product metrics. It includes a light/dark theme switch and uses fictional order records. Navigation, search, and report controls are UI placeholders; no backend or real customer data is connected.
