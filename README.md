@@ -1,6 +1,6 @@
 # E-commerce Dashboard
 
-**Live site:** https://siddhubn.github.io/ecomdashb-nextjs/
+**More Clarity at :** https://siddhubn.github.io/ecomdashb-nextjs/
 
 **[Check out the live demo](https://siddhubn.github.io/ecomdashb-nextjs/)** · GitHub Pages
 
