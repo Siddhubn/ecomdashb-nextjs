@@ -62,7 +62,7 @@ const MainContent = () => {
                             <tr>
                                 <td>
                                     <FaUserCircle className="user-avatar" />
-                                    <p>Siddharth B N</p>
+                                    <p>Sample Customer 01</p>
                                 </td>
                                 <td>2026-02-21</td>
                                 <td>
@@ -74,7 +74,7 @@ const MainContent = () => {
                             <tr>
                                 <td>
                                     <FaUserCircle className="user-avatar" />
-                                    <p>Raju</p>
+                                    <p>Sample Customer 02</p>
                                 </td>
                                 <td>2026-02-10</td>
                                 <td>
@@ -86,7 +86,7 @@ const MainContent = () => {
                             <tr>
                                 <td>
                                     <FaUserCircle className="user-avatar" />
-                                    <p>Shreya</p>
+                                    <p>Sample Customer 03</p>
                                 </td>
                                 <td>2026-01-05</td>
                                 <td>
@@ -98,7 +98,7 @@ const MainContent = () => {
                             <tr>
                                 <td>
                                     <FaUserCircle className="user-avatar" />
-                                    <p>John</p>
+                                    <p>Sample Customer 04</p>
                                 </td>
                                 <td>2025-12-28</td>
                                 <td>
